@@ -5,7 +5,8 @@ import App from './App.jsx'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 
-import '@fortawesome/fontawesome-free/css/all.min.css'
+// import '@fortawesome/fontawesome-free/css/all.min.css'
+import '../node_modules/@fortawesome/fontawesome-free/css/all.min.css'
 import PreLoader from './components/PreLoader.jsx'
 
 import 'animate.css';

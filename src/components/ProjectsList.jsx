@@ -8,7 +8,7 @@ export default function ProjectsList() {
                 <div className="project-box mt-14 grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4">
                     {ListProject.map((project) => (
                         <div className="p-4 bg-zinc-800 rounded-md" key={project.id} data-aos="fade-up" data-aos-duration="1000" data-aos-delay={project.dad}>
-                            <img src={project.gambar} alt="Project Image" />
+                            <img src={project.gambar} alt={project.alt} />
                             <div>
                                 <h1 className="text-2xl font-bold my-4">{project.nama}</h1>
                                 <p className="text-base/loose mb-4">{project.desk}</p>
@@ -18,7 +18,7 @@ export default function ProjectsList() {
                                     ))}
                                 </div>
                                 <div className="mt-8 text-center">
-                                    <a className="bg-violet-700 p-3 rounded-lg block border-zinc-600 hover:bg-violet-600" href="#">Lihat Website</a>
+                                    <a className="bg-violet-700 p-3 rounded-lg block border-zinc-600 hover:bg-violet-600" href={project.url}>See Website</a>
                                 </div>
                             </div>
                         </div>
